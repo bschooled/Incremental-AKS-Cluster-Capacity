@@ -4,7 +4,7 @@ Azure Function App that periodically increases AKS node pool minimum capacity wi
 
 ## Overview
 
-This solution deploys an Azure Function App that runs on a schedule (every 30 seconds by default) to incrementally increase the minimum node count of an AKS node pool. It includes exponential backoff logic to handle Azure capacity constraints gracefully.
+This solution deploys an Azure Function App that runs on a schedule (every 30 seconds by default) to incrementally increase the minimum node count of an AKS node pool. It includes exponential backoff logic to handle Azure allocation failures gracefully.
 
 ## Architecture
 
