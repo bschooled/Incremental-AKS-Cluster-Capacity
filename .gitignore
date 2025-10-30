@@ -1,0 +1,27 @@
+# Deployment artifacts
+deploy-temp/
+function-deployment.zip
+*.log
+
+# Azure Function App local settings
+local.settings.json
+.vscode/
+.azure/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp

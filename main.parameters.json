@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "functionAppName": {
+      "value": "func-aks-scaler-prod"
+    },
+    "aksClusterName": {
+      "value": "your-aks-cluster-name"
+    },
+    "aksNodePoolName": {
+      "value": "your-node-pool-name"
+    },
+    "aksResourceGroupName": {
+      "value": "your-aks-resource-group"
+    },
+    "maxNodeCount": {
+      "value": 10
+    },
+    "initialMinNodeCount": {
+      "value": 1
+    },
+    "scheduleExpression": {
+      "value": "*/30 * * * * *"
+    }
+  }
+}
